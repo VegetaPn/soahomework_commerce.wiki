@@ -4,6 +4,7 @@
 ## 安装&启动  
 
 我已经把处理好了的WSO2 Identity Server(IS)放到了项目中的‘OAuth2相关部分’文件夹中。无需安装，进入wso2is-5.1.0/bin目录后可直接运行脚本启动IS。  
+由于在esb的InSequence中Oauth配置项的端口是写死的，为9444，所以要保证IS运行所用的端口也为9444，否则要改EcommerceAPI.xml文件，将oauthService中remoteServiceUrl里的端口号改成自己的。  
 
 ## 使用  
 
